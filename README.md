@@ -79,7 +79,7 @@ Perguntas, idioma, unidade de medida, pipa, cenário e marcos mudam conforme o l
 
 ## Por dentro
 
-- **217 perguntas** e milhares de respostas aceitas, em português, inglês e espanhol.
+- **248 perguntas** e milhares de respostas aceitas, em português, inglês e espanhol.
 - **Tudo desenhado em código:** pipas, bichos, prédios, montanhas e céu são feitos em Canvas 2D, com um filtro que transforma a cena em pixel art de paleta limitada.
 - **Um único arquivo HTML**, em JavaScript puro, sem framework e sem etapa de build.
 - **O resultado mora no link:** dá para compartilhar uma partida e rever a subida inteira sem guardar nada no servidor.
@@ -98,7 +98,7 @@ O código é privado. Este repositório é a vitrine do projeto.
 Kitedle is a daily trivia game. Each question has many valid answers, and the rarer yours is, the higher the kite flies, from a rooftop all the way to the Moon.
 
 - **Five regional editions** (Brazil, United States, Latin America, United Kingdom, India), each with its own questions, language, units, kite, scenery and landmarks.
-- **217 questions** and thousands of accepted answers, in Portuguese, English and Spanish.
+- **248 questions** and thousands of accepted answers, in Portuguese, English and Spanish.
 - **Everything is drawn in code** with Canvas 2D, then turned into limited-palette pixel art.
 - **A single HTML file** in plain JavaScript, with no framework and no build step.
 - **Results live in the link**, so you can share a game and replay the whole climb.
