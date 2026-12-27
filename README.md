@@ -8,7 +8,7 @@
 
 [Português](#como-funciona) · [English](#english)
 
-*Em breve no ar · Coming soon*
+### [▶ Jogar agora · Play now](https://kitedle.pages.dev)
 
 </div>
 
